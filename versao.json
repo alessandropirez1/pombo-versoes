@@ -1,27 +1,27 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2026-12-15",
-  "notes": "Botão direito > Compartilhar agora abre um submenu com todas as opções (copiar link, e-mail, WhatsApp, enviar o arquivo, acesso do link no Drive). A barra de ações de baixo agora é móvel: arraste para qualquer lugar da janela e o Pombo lembra a posição; dois cliques nos pontinhos devolvem ao lugar de sempre.",
+  "notes": "Corrige o botão direito > Compartilhar: no Mac, escolher uma opção dentro do submenu (copiar link, e-mail, WhatsApp, acesso do link, enviar o arquivo) não fazia nada. Agora funciona em arquivos e pastas.",
   "intel": {
     "parts": [
-      "v1.0.0/intel.dmg.part00",
-      "v1.0.0/intel.dmg.part01",
-      "v1.0.0/intel.dmg.part02",
-      "v1.0.0/intel.dmg.part03",
-      "v1.0.0/intel.dmg.part04"
+      "v1.0.1/intel.dmg.part00",
+      "v1.0.1/intel.dmg.part01",
+      "v1.0.1/intel.dmg.part02",
+      "v1.0.1/intel.dmg.part03",
+      "v1.0.1/intel.dmg.part04"
     ],
-    "size": 119108264,
-    "sha256": "cdd9ef4612b105bb0b9a3f406d075a6594d7c12e95b8c154933ae799f58eb18d"
+    "size": 119108323,
+    "sha256": "b540bcacc2fe8641cffe3828b4f42049dcc604cfe97f386459fe62ffcd96d118"
   },
   "arm": {
     "parts": [
-      "v1.0.0/apple-silicon.dmg.part00",
-      "v1.0.0/apple-silicon.dmg.part01",
-      "v1.0.0/apple-silicon.dmg.part02",
-      "v1.0.0/apple-silicon.dmg.part03",
-      "v1.0.0/apple-silicon.dmg.part04"
+      "v1.0.1/apple-silicon.dmg.part00",
+      "v1.0.1/apple-silicon.dmg.part01",
+      "v1.0.1/apple-silicon.dmg.part02",
+      "v1.0.1/apple-silicon.dmg.part03",
+      "v1.0.1/apple-silicon.dmg.part04"
     ],
-    "size": 113604073,
-    "sha256": "6a8fa1cd024a5437f7223ba2ad40ed5ba935c2793b6765749a8b34f45c1d88da"
+    "size": 113604133,
+    "sha256": "6860341923c12bc88388101dc5d0cc8af68d9eaf7e7f16d09aa687f1c0fb1bfb"
   }
 }
