@@ -1,0 +1,27 @@
+{
+  "version": "0.9.9",
+  "date": "2026-12-15",
+  "notes": "Versão de teste do botão Atualizar.\n- Nova pasta: apertar Enter agora cria a pasta (antes o Enter cancelava).\n- Renomear e as outras janelas de nome também confirmam com Enter.\n- Atualizações agora vêm do repositório pombo-versoes.",
+  "intel": {
+    "parts": [
+      "v0.9.9/intel.dmg.part00",
+      "v0.9.9/intel.dmg.part01",
+      "v0.9.9/intel.dmg.part02",
+      "v0.9.9/intel.dmg.part03",
+      "v0.9.9/intel.dmg.part04"
+    ],
+    "size": 119107637,
+    "sha256": "fc5bf200838e59590bf89940b46f6f868435fe2fbdc6376ac2e7b25d5b0fc6f3"
+  },
+  "arm": {
+    "parts": [
+      "v0.9.9/apple-silicon.dmg.part00",
+      "v0.9.9/apple-silicon.dmg.part01",
+      "v0.9.9/apple-silicon.dmg.part02",
+      "v0.9.9/apple-silicon.dmg.part03",
+      "v0.9.9/apple-silicon.dmg.part04"
+    ],
+    "size": 113602579,
+    "sha256": "8f15e47cbeab12b4c29f15af62d612947ac0ea74c27762b4c9b69e27f3da01f2"
+  }
+}
