@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade do Pombo</title>
+<link rel="icon" href="../icone.png">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<main>
+<header>
+  <img src="../icone.png" alt="Ícone do Pombo">
+  <div>
+    <h1>Política de Privacidade</h1>
+    <p class="sub">Pombo para macOS · Última atualização: 16 de dezembro de 2026</p>
+  </div>
+</header>
+
+<p>Esta política explica quais dados o Pombo acessa, como usa esses dados e onde eles ficam guardados. O Pombo é um aplicativo para Mac que funciona como um gerenciador de arquivos para o seu Google Drive.</p>
+
+<h2>Resumo</h2>
+<ul>
+  <li>O Pombo roda inteiramente no seu Mac. Não existe servidor do Pombo.</li>
+  <li>Seus arquivos e dados do Google vão direto do seu Mac para o Google, e do Google para o seu Mac.</li>
+  <li>O Pombo não envia seus dados para o desenvolvedor nem para ninguém, não usa publicidade, não faz rastreamento e não vende dados.</li>
+</ul>
+
+<h2>Dados do Google que o Pombo acessa</h2>
+<p>Quando você clica em <strong>Entrar com Google</strong>, o Pombo pede permissão para acessar o seu Google Drive (permissão <code>https://www.googleapis.com/auth/drive</code>, “ver, editar, criar e excluir todos os seus arquivos do Google Drive”). Ele precisa dessa permissão porque é um gerenciador de arquivos completo: mostra todas as suas pastas e arquivos, inclusive os compartilhados com você, e deixa você mexer em qualquer um deles.</p>
+<p>Com essa permissão, o Pombo acessa:</p>
+<ul>
+  <li>O endereço de e-mail da sua conta Google, para mostrar qual conta está conectada.</li>
+  <li>A lista de pastas e arquivos do seu Drive, com nome, tamanho, tipo, data de modificação e dono, e, nos itens compartilhados com você, quem compartilhou.</li>
+  <li>O conteúdo dos arquivos, somente quando você pede para baixar ou visualizar um arquivo.</li>
+  <li>As configurações de compartilhamento por link de um arquivo, somente quando você pede para ver ou mudar o link.</li>
+</ul>
+
+<h2>Como o Pombo usa esses dados</h2>
+<p>O Pombo usa os dados do Google Drive apenas para fazer o que você pede dentro do app:</p>
+<ul>
+  <li>Mostrar suas pastas e arquivos na janela.</li>
+  <li>Baixar arquivos para a pasta do Mac que você escolher.</li>
+  <li>Enviar arquivos do seu Mac para o Drive.</li>
+  <li>Criar pastas, renomear, mover, mandar para a lixeira e restaurar arquivos.</li>
+  <li>Mostrar a pré-visualização de imagens e PDFs.</li>
+  <li>Ver, ligar ou desligar o compartilhamento por link e copiar o link de um arquivo.</li>
+</ul>
+<p>O Pombo nunca faz nada disso sozinho: cada ação acontece porque você clicou ou arrastou algo no app.</p>
+
+<h2>Onde os dados ficam guardados</h2>
+<ul>
+  <li><strong>Acesso à conta:</strong> depois que você entra, o Google entrega ao Pombo uma chave de acesso (token). Ela fica guardada só no seu Mac, na pasta de dados do Pombo, cifrada pelo Chaveiro (Keychain) do macOS sempre que o sistema permite. O Pombo nunca vê nem guarda sua senha do Google.</li>
+  <li><strong>Arquivos baixados:</strong> ficam na pasta do Mac que você escolheu.</li>
+  <li><strong>Pré-visualizações:</strong> uma cópia temporária do arquivo fica na pasta temporária do macOS enquanto você visualiza.</li>
+  <li>Nenhum dado do Google é enviado para servidores do desenvolvedor ou de terceiros.</li>
+</ul>
+
+<h2>Compartilhamento com terceiros</h2>
+<p>O Pombo não compartilha, não vende e não transfere dados do Google para ninguém. Os únicos serviços com que o app se comunica são o Google (para o seu Drive) e o GitHub, apenas para conferir se existe uma versão nova do Pombo. Essa conferência baixa um arquivo público com o número da versão e não envia nenhum dado seu.</p>
+
+<h2>Política de Dados do Usuário das APIs do Google</h2>
+<p>O uso e a transferência, pelo Pombo, de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+<h2>Como remover o acesso e apagar seus dados</h2>
+<ul>
+  <li>No Pombo, você pode desconectar a conta Google. Isso apaga do seu Mac a chave de acesso dessa conta.</li>
+  <li>Você também pode cancelar o acesso do Pombo a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Ao apagar o Pombo do Mac, apague também a pasta <code>~/Library/Application Support/Pombo</code> para remover todos os dados que ele guardou.</li>
+</ul>
+
+<h2>Crianças</h2>
+<p>O Pombo não é direcionado a crianças menores de 13 anos e não coleta dados de crianças de propósito.</p>
+
+<h2>Mudanças nesta política</h2>
+<p>Se esta política mudar, a nova versão será publicada nesta página com a data atualizada.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas sobre privacidade: abra um pedido em <a href="https://github.com/alessandropirez1/pombo-versoes/issues">github.com/alessandropirez1/pombo-versoes/issues</a>.</p>
+
+<footer><a href="../">Página inicial do Pombo</a></footer>
+</main>
+</body>
+</html>
