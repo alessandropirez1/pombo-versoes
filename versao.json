@@ -1,27 +1,27 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "date": "2026-12-16",
-  "notes": "Entrar no Google Drive ficou mais fácil: o Pombo já vem com a chave do Google, então é só tocar em Entrar com Google e fazer login na tela normal do Google, sem colar Client ID nem Client Secret. Quem quiser usar uma chave própria pode escolher o arquivo .json do Google em Trocar chave do Google.",
+  "notes": "O Pombo agora é só para o Google Drive: as opções SFTP, FTP e FTPS saíram da Nova conexão e da barra lateral. A janela Nova conexão abre direto em Entrar com Google.",
   "intel": {
     "parts": [
-      "v1.1.0/intel.dmg.part00",
-      "v1.1.0/intel.dmg.part01",
-      "v1.1.0/intel.dmg.part02",
-      "v1.1.0/intel.dmg.part03",
-      "v1.1.0/intel.dmg.part04"
+      "v1.2.0/intel.dmg.part00",
+      "v1.2.0/intel.dmg.part01",
+      "v1.2.0/intel.dmg.part02",
+      "v1.2.0/intel.dmg.part03",
+      "v1.2.0/intel.dmg.part04"
     ],
-    "size": 119109559,
-    "sha256": "b85b28588363b436fe482ea3a2ec4a9749f358491d0bd1fe724be1bf99e57c1a"
+    "size": 119109402,
+    "sha256": "d6a5f0e9f96314e4275232fbf969f1fe797874e8f462a249286b9c6679337734"
   },
   "arm": {
     "parts": [
-      "v1.1.0/apple-silicon.dmg.part00",
-      "v1.1.0/apple-silicon.dmg.part01",
-      "v1.1.0/apple-silicon.dmg.part02",
-      "v1.1.0/apple-silicon.dmg.part03",
-      "v1.1.0/apple-silicon.dmg.part04"
+      "v1.2.0/apple-silicon.dmg.part00",
+      "v1.2.0/apple-silicon.dmg.part01",
+      "v1.2.0/apple-silicon.dmg.part02",
+      "v1.2.0/apple-silicon.dmg.part03",
+      "v1.2.0/apple-silicon.dmg.part04"
     ],
-    "size": 113605046,
-    "sha256": "536ba7868df31aea51cc7c459d4f74c0dcb51725badd774c0793f1f374abb5b5"
+    "size": 113604965,
+    "sha256": "1306141cebeb46955944654642feac87bd742821fa2a18a1064fa7febb6d509d"
   }
 }
