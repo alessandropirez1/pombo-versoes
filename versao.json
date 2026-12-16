@@ -1,27 +1,27 @@
 {
-  "version": "1.0.1",
-  "date": "2026-12-15",
-  "notes": "Corrige o botão direito > Compartilhar: no Mac, escolher uma opção dentro do submenu (copiar link, e-mail, WhatsApp, acesso do link, enviar o arquivo) não fazia nada. Agora funciona em arquivos e pastas.",
+  "version": "1.1.0",
+  "date": "2026-12-16",
+  "notes": "Entrar no Google Drive ficou mais fácil: o Pombo já vem com a chave do Google, então é só tocar em Entrar com Google e fazer login na tela normal do Google, sem colar Client ID nem Client Secret. Quem quiser usar uma chave própria pode escolher o arquivo .json do Google em Trocar chave do Google.",
   "intel": {
     "parts": [
-      "v1.0.1/intel.dmg.part00",
-      "v1.0.1/intel.dmg.part01",
-      "v1.0.1/intel.dmg.part02",
-      "v1.0.1/intel.dmg.part03",
-      "v1.0.1/intel.dmg.part04"
+      "v1.1.0/intel.dmg.part00",
+      "v1.1.0/intel.dmg.part01",
+      "v1.1.0/intel.dmg.part02",
+      "v1.1.0/intel.dmg.part03",
+      "v1.1.0/intel.dmg.part04"
     ],
-    "size": 119108323,
-    "sha256": "b540bcacc2fe8641cffe3828b4f42049dcc604cfe97f386459fe62ffcd96d118"
+    "size": 119109559,
+    "sha256": "b85b28588363b436fe482ea3a2ec4a9749f358491d0bd1fe724be1bf99e57c1a"
   },
   "arm": {
     "parts": [
-      "v1.0.1/apple-silicon.dmg.part00",
-      "v1.0.1/apple-silicon.dmg.part01",
-      "v1.0.1/apple-silicon.dmg.part02",
-      "v1.0.1/apple-silicon.dmg.part03",
-      "v1.0.1/apple-silicon.dmg.part04"
+      "v1.1.0/apple-silicon.dmg.part00",
+      "v1.1.0/apple-silicon.dmg.part01",
+      "v1.1.0/apple-silicon.dmg.part02",
+      "v1.1.0/apple-silicon.dmg.part03",
+      "v1.1.0/apple-silicon.dmg.part04"
     ],
-    "size": 113604133,
-    "sha256": "6860341923c12bc88388101dc5d0cc8af68d9eaf7e7f16d09aa687f1c0fb1bfb"
+    "size": 113605046,
+    "sha256": "536ba7868df31aea51cc7c459d4f74c0dcb51725badd774c0793f1f374abb5b5"
   }
 }
