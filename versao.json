@@ -1,27 +1,27 @@
 {
-  "version": "1.3.1",
+  "version": "1.4.0",
   "date": "2026-12-16",
-  "notes": "O botão Abrir link do Drive ganhou destaque: aparece em verde na barra lateral, ao lado de Nova conexão quando nenhuma conta está aberta, e numa caixa própria na janela Nova conexão.",
+  "notes": "Quando um download termina, aparece um aviso com o botão Abrir pasta, e cada download pronto ganha o botão Abrir pasta na lista. Na barra de transferências de baixo, cada arquivo agora tem os botões Pausar, Continuar e Cancelar com nome. Também corrige a barra de baixo alargando a janela quando havia muitos botões.",
   "intel": {
     "parts": [
-      "v1.3.1/intel.dmg.part00",
-      "v1.3.1/intel.dmg.part01",
-      "v1.3.1/intel.dmg.part02",
-      "v1.3.1/intel.dmg.part03",
-      "v1.3.1/intel.dmg.part04"
+      "v1.4.0/intel.dmg.part00",
+      "v1.4.0/intel.dmg.part01",
+      "v1.4.0/intel.dmg.part02",
+      "v1.4.0/intel.dmg.part03",
+      "v1.4.0/intel.dmg.part04"
     ],
-    "size": 119111440,
-    "sha256": "0bd5121cdf6c83624c4c88a09a09cc2dacd0e28927dfbd91b990d438b0c3ad39"
+    "size": 119112120,
+    "sha256": "7cac447798d25c16b671765cc019cd25e95e0e449e84209c058a995b94a469a1"
   },
   "arm": {
     "parts": [
-      "v1.3.1/apple-silicon.dmg.part00",
-      "v1.3.1/apple-silicon.dmg.part01",
-      "v1.3.1/apple-silicon.dmg.part02",
-      "v1.3.1/apple-silicon.dmg.part03",
-      "v1.3.1/apple-silicon.dmg.part04"
+      "v1.4.0/apple-silicon.dmg.part00",
+      "v1.4.0/apple-silicon.dmg.part01",
+      "v1.4.0/apple-silicon.dmg.part02",
+      "v1.4.0/apple-silicon.dmg.part03",
+      "v1.4.0/apple-silicon.dmg.part04"
     ],
-    "size": 113606628,
-    "sha256": "7e319bfec7197a981168a7c0988094405eea4fe9850b4c15fbd2b3215d4eff43"
+    "size": 113607402,
+    "sha256": "a50d7415b99c198c9574df2072f2f26bf2e07ca75de04419856d74d13f180499"
   }
 }
